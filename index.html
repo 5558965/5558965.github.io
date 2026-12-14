@@ -1641,45 +1641,65 @@
 </style>
 
 <script>
-    // Animation des pourcentages au scroll
+    // Animation des pourcentages au scroll - VERSION CORRIGÉE
     document.addEventListener('DOMContentLoaded', function() {
+        let skillsAnimated = false;
+        
         // Animation des compétences
         const animateSkills = () => {
+            if (skillsAnimated) return; // Éviter la double animation
+            skillsAnimated = true;
+            
             const skillItems = document.querySelectorAll('.skill-item');
             
-            skillItems.forEach(item => {
+            skillItems.forEach((item, index) => {
                 const percentElement = item.querySelector('.skill-percent');
                 const progressBar = item.querySelector('.progress-bar');
+                
+                if (!percentElement || !progressBar) {
+                    console.warn('Élément skill manquant pour:', item);
+                    return;
+                }
+                
                 const target = parseInt(percentElement.getAttribute('data-target'));
                 
-                let current = 0;
-                const increment = target / 50;
-                
-                const timer = setInterval(() => {
-                    current += increment;
-                    if (current >= target) {
-                        current = target;
-                        clearInterval(timer);
-                    }
+                // Délai progressif pour effet en cascade
+                setTimeout(() => {
+                    let current = 0;
+                    const increment = target / 50;
                     
-                    percentElement.textContent = Math.round(current) + '%';
-                    progressBar.style.width = current + '%';
-                    progressBar.setAttribute('aria-valuenow', current);
-                }, 20);
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            current = target;
+                            clearInterval(timer);
+                        }
+                        
+                        percentElement.textContent = Math.round(current) + '%';
+                        progressBar.style.width = current + '%';
+                        progressBar.setAttribute('aria-valuenow', Math.round(current));
+                    }, 20);
+                }, index * 100); // Délai de 100ms entre chaque barre
             });
         };
         
         // Observer pour déclencher l'animation
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    animateSkills();
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.5 });
+        const skillsSection = document.getElementById('skills');
         
-        observer.observe(document.getElementById('skills'));
+        if (skillsSection) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !skillsAnimated) {
+                        console.log('Section skills visible - Animation déclenchée');
+                        animateSkills();
+                    }
+                });
+            }, { threshold: 0.3 }); // Seuil réduit à 30% pour déclencher plus tôt
+            
+            observer.observe(skillsSection);
+        } else {
+            console.error('Section #skills introuvable');
+        }
     });
 </script>
     </section>
