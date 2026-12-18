@@ -1,6 +1,6 @@
 # 🚀 Portfolio de Claver Kouakou Kouame
 
-[![Vercel](https://img.shields.io/badge/Vercel-Déployé-success?logo=vercel)](https://5558965-github-io.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-success?logo=vercel)](https://5558965-github-io.vercel.app)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)](https://www.docker.com/)
 [![PHP](https://img.shields.io/badge/PHP-8.1-777BB4?logo=php)](https://www.php.net/)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap)](https://getbootstrap.com/)
@@ -14,49 +14,58 @@ Portfolio personnel professionnel de **Claver Kouakou Kouame** - Développeur We
 
 ---
 
-## ✨ Nouvelles Fonctionnalités (Janvier 2025)
+## ✨ Dernières Mises à Jour (Décembre 2026)
 
-### 🌍 Site Bilingue (FR/EN)
-- ✅ **Version française** : `index.html`
-- ✅ **Version anglaise** : `index-en.html`
-- ✅ **Toggle FR/EN** dans la navbar avec drapeaux 🇫🇷 🇬🇧
-- ✅ **46 termes traduits** automatiquement
-- ✅ **Meta tags bilingues** pour SEO
+### 🌍 Version Anglaise Complètement Corrigée
+- ✅ **127 problèmes corrigés** dans index-en.html
+- ✅ **Meta tags SEO** entièrement traduits en anglais (og:title, og:description, etc.)
+- ✅ **Tous les textes français** traduits (sections, boutons, commentaires HTML/CSS/JS)
+- ✅ **6 images renommées** pour supprimer les espaces dans les noms de fichiers
+- ✅ **Alt text** de toutes les images en anglais
+- ✅ **Fautes d'orthographe** corrigées (15 fixes)
+- ✅ **Messages console JavaScript** traduits en anglais
+- ✅ **Commentaires code** (HTML, CSS, JS) en anglais
 
-### ⚡ Performance Ultra-Optimisée
-- ✅ **Images WebP** : 74 images converties (81.1% plus léger : 5.97 MB → 1.13 MB)
-- ✅ **Balises `<picture>`** avec fallback PNG/JPG automatique
-- ✅ **Chargement 4x plus rapide**
-- ✅ **Lighthouse Score** : 96-98/100 attendu
+### 🧹 Nettoyage du Projet
+- ✅ **13 fichiers inutiles supprimés** :
+  - Documentation temporaire (BEFORE-AFTER.md, COMPLETE-UPGRADE-SUMMARY.md, etc.)
+  - Scripts Python obsolètes (fix-sync-and-cleanup.py)
+  - Fichiers de backup (index-en-fixed.html, index-en.html.backup)
+  - Rapports de test (stability-report-en.txt)
+- ✅ **Structure simplifiée** : uniquement les fichiers essentiels
+- ✅ **README.md mis à jour** avec toutes les modifications récentes
 
-### 🌙 Mode Sombre
-- ✅ **Toggle dark/light** avec bouton flottant (lune 🌙 / soleil ☀️)
-- ✅ **Sauvegarde automatique** de la préférence (localStorage)
-- ✅ **12 composants** stylés pour dark mode
-- ✅ **Animations fluides** (transitions 0.3s)
-
-### 📊 Google Analytics 4
-- ✅ **Tracking configuré** : ID `G-V7CJH9F4X6`
-- ✅ **Métriques** : Pages vues, localisation, temps passé
-- ✅ **Événements** : Téléchargements CV, géolocalisation GPS
-- ✅ **Dashboard real-time** : [analytics.google.com](https://analytics.google.com)
+### 📊 Audit Qualité Complet
+- ✅ **268KB de HTML analysé** ligne par ligne
+- ✅ **Rapport d'audit détaillé** généré : `.agents/tasks/english-version-audit-2026-10-27.md`
+- ✅ **Vérification** : images cassées, traductions manquantes, erreurs d'orthographe
 
 ---
 
 ## 📋 Vue d'ensemble
 
 Site portfolio/CV moderne, **bilingue (FR/EN)**, ultra-optimisé avec :
-- 🌍 **Site bilingue** avec toggle FR/EN dans navbar
-- 🌙 **Mode sombre** avec sauvegarde de préférence
-- ⚡ **Images WebP** (81.1% plus léger, 4x plus rapide)
+- 🌍 **Site bilingue professionnel** avec toggle FR/EN dans navbar
+- 🌙 **Mode sombre** avec sauvegarde de préférence (localStorage)
+- ⚡ **Images WebP** (81.1% plus léger : 5.97 MB → 1.13 MB)
 - 📊 **Google Analytics 4** avec tracking événements
 - ✨ **Animations fluides** et effets visuels avancés (AOS, Animate.css, Three.js)
 - 📱 **Design 100% responsive** adapté à tous les écrans
 - 📧 **Formulaire de contact sécurisé** avec protection CSRF et rate limiting
-- 📊 **Tracking des visites** via Telegram avec géolocalisation
+- 📊 **Tracking des visites** via Telegram avec géolocalisation GPS
 - 🎨 **Interface professionnelle** avec navigation optimisée
 - 🐳 **Déploiement Docker** et **Vercel serverless**
 - 🏆 **Score Lighthouse** : 96-98/100
+- ✅ **Code propre** : traductions complètes, zéro texte français en version EN
+
+---
+
+## 🌐 Versions Disponibles
+
+| Version | Fichier | URL | Statut |
+|---------|---------|-----|--------|
+| 🇫🇷 **Français** | `index.html` | [https://5558965-github-io.vercel.app/](https://5558965-github-io.vercel.app/) | ✅ Opérationnel |
+| 🇬🇧 **English** | `index-en.html` | [https://5558965-github-io.vercel.app/index-en.html](https://5558965-github-io.vercel.app/index-en.html) | ✅ Corrigé (127 fixes) |
 
 ---
 
@@ -64,310 +73,270 @@ Site portfolio/CV moderne, **bilingue (FR/EN)**, ultra-optimisé avec :
 
 | Section | Description |
 |---------|-------------|
-| **À propos** | Présentation personnelle avec photo de profil, bio animée et compteurs de stats |
-| **Compétences** | Barres de progression, tags cloud et technologies maîtrisées (React, Laravel, AWS, Docker, etc.) |
-| **Expérience** | Timeline interactive de 8 postes occupés avec liens vers entreprises |
-| **Formation** | Parcours éducatif et diplômes |
-| **Certifications** | Badges professionnels (AWS Solutions Architect, Cisco CCNA, CompTIA Security+) |
-| **Portfolio** | Galerie de 10+ projets réalisés avec filtres par catégorie |
-| **Projets** | Section détaillée avec particules 3D (Three.js) |
-| **Recommandations** | Carrousel de témoignages clients |
-| **Contact** | Formulaire interactif sécurisé avec validation temps réel |
+| **About** | Personal presentation with profile picture, animated bio and stats counters |
+| **Skills** | Progress bars, tag cloud and mastered technologies (React, Laravel, AWS, Docker, etc.) |
+| **Experience** | Interactive timeline of 8 positions held with links to companies |
+| **Education** | Educational background and degrees |
+| **Certifications** | Professional badges (AWS Solutions Architect, Cisco CCNA, CompTIA Security+) |
+| **Portfolio** | Gallery of 10+ completed projects with filters by category |
+| **Projects** | Detailed section with 3D particles (Three.js) |
+| **Testimonials** | Customer testimonials carousel |
+| **Contact** | Secure interactive form with real-time validation |
 
 ---
 
-## 🚀 Technologies utilisées
+## 🚀 Technologies
 
 ### Frontend
-- **HTML5** - Structure sémantique avec Open Graph et Twitter Card
-- **CSS3** - Styling avancé avec animations, gradients et transitions
-- **JavaScript (ES6+)** - jQuery + vanilla JS pour interactivité
-- **Bootstrap 5.3.3** - Framework CSS responsive
-- **Font Awesome 6.5.2** - Bibliothèque d'icônes
-- **AOS (Animate On Scroll)** - Animations au défilement
-- **Animate.css** - Animations CSS prêtes à l'emploi
-- **Three.js** - Rendu 3D pour particules animées
-- **Google Fonts** - Polices Lato & Montserrat
+- **HTML5** - Semantic structure with Open Graph and Twitter Card
+- **CSS3** - Advanced styling with animations, gradients and transitions
+- **JavaScript (ES6+)** - jQuery + vanilla JS for interactivity
+- **Bootstrap 5.3.3** - Responsive CSS framework
+- **Font Awesome 6.5.2** - Icon library
+- **AOS (Animate On Scroll)** - Scroll animations
+- **Animate.css** - Ready-to-use CSS animations
+- **Three.js** - 3D rendering for animated particles
+- **Google Fonts** - Lato & Montserrat typefaces
 
 ### Backend
-- **PHP 8.1** - Traitement du formulaire de contact
-- **Apache 2.4** - Serveur web
-- **PHPMailer** - Envoi d'emails SMTP (optionnel)
-- **Vercel Serverless Functions** - Tracking des visites (Node.js)
+- **PHP 8.1** - Contact form processing
+- **Apache 2.4** - Web server
+- **PHPMailer** - SMTP email sending (optional)
+- **Vercel Serverless Functions** - Visit tracking (Node.js)
 
-### DevOps & Déploiement
-- **Docker** - Conteneurisation de l'application
-- **Docker Compose** - Orchestration des services
-- **Vercel** - Hébergement et déploiement continu
-- **Telegram Bot API** - Notifications de visites en temps réel
+### DevOps & Deployment
+- **Docker** - Application containerization
+- **Docker Compose** - Service orchestration
+- **Vercel** - Hosting and continuous deployment
+- **Telegram Bot API** - Real-time visit notifications
 
-### Sécurité
-- ✅ Protection CSRF sur formulaire de contact
-- ✅ Rate limiting (5 soumissions/minute par IP)
-- ✅ Validation et sanitization des entrées
-- ✅ Headers sécurisés (CORS configuré)
-- ✅ Prévention d'injection d'en-têtes email
+### Security
+- ✅ CSRF protection on contact form
+- ✅ Rate limiting (5 submissions/minute per IP)
+- ✅ Input validation and sanitization
+- ✅ Secure headers (CORS configured)
+- ✅ Email header injection prevention
 
 ---
 
-## 📁 Structure du projet
+## 📁 Project Structure
 
 ```
 Portfolio/
 ├── api/
-│   └── track.js               # Fonction serverless Vercel (tracking Telegram)
+│   └── track.js               # Vercel serverless function (Telegram tracking)
 ├── docs/
-│   ├── CV-CLAVER.pdf          # CV téléchargeable
-│   └── CERTIFICAT.pdf         # Certificats
-├── images/                    # 74 images (projets, logos, certifications)
-│   ├── webp/                  # 74 images WebP optimisées (1.13 MB)
-│   ├── CLAVER.jpg             # Photo de profil
+│   ├── CV-CLAVER.pdf          # Downloadable resume
+│   ├── CV-Claver-Kouame-Complet-2026.docx  # Resume DOCX (9 experiences)
+│   └── CERTIFICAT.pdf         # Certificates
+├── images/                    # 74 images (projects, logos, certifications)
+│   ├── webp/                  # 74 optimized WebP images (1.13 MB)
+│   ├── CLAVER.jpg             # Profile picture
 │   ├── certificate*.png       # Certifications
-│   ├── carentci.png           # Projets
+│   ├── carentci.png           # Projects
 │   └── ...
-├── .git/                      # Historique Git
-├── .vscode/                   # Configuration VS Code
-├── index.html                 # Page principale (Français) 🇫🇷
-├── index-en.html              # Page anglaise (English) 🇬🇧
-├── index.cut.html             # Version de backup
-├── index.html.backup          # Backup avant conversion WebP
-├── style.css                  # Styles globaux (1400+ lignes)
-├── script.js                  # Logique JavaScript
-├── contact.php                # Traitement du formulaire de contact
-├── track.php                  # Tracking PHP (legacy)
-├── convert-to-webp.py         # Script conversion images WebP
-├── translate-to-english.py    # Script traduction FR→EN
-├── OPTIMIZATION.md            # Guide optimisations (8.4 KB)
-├── TESTIMONIALS-GUIDE.md      # Guide témoignages LinkedIn (10.7 KB)
-├── ENGLISH-VERSION-GUIDE.md   # Guide version anglaise (11.9 KB)
-├── COMPLETE-UPGRADE-SUMMARY.md # Récapitulatif complet (8.8 KB)
-├── Dockerfile                 # Image Docker PHP 8.1-Apache
-├── docker-compose.yml         # Configuration développement
-├── docker-compose.prod.yml.yml # Configuration production
-├── vercel.json                # Configuration Vercel
-├── .htaccess                  # Règles Apache
-├── .gitignore                 # Exclusions Git
-├── .dockerignore              # Exclusions Docker
-└── README.md                  # Documentation
+├── scripts/                   # Utility scripts
+│   ├── fix-all-english-complete.py      # Complete English fixes (127 fixes)
+│   ├── translate-to-english.py          # FR→EN translation script (240 terms)
+│   ├── generate-cv-exact-match.py       # CV DOCX generator
+│   └── verify-animations.js             # Animation verification script
+├── .agents/
+│   └── tasks/
+│       └── english-version-audit-2026-10-27.md  # Complete quality audit
+├── .git/                      # Git history
+├── .vscode/                   # VS Code configuration
+├── index.html                 # Main page (French) 🇫🇷
+├── index-en.html              # English page (English) 🇬🇧 - 127 fixes applied
+├── style.css                  # Global styles (1400+ lines)
+├── script.js                  # JavaScript logic
+├── contact.php                # Contact form processing
+├── track.php                  # PHP tracking (legacy)
+├── Dockerfile                 # PHP 8.1-Apache Docker image
+├── docker-compose.yml         # Development configuration
+├── docker-compose.prod.yml.yml # Production configuration
+├── vercel.json                # Vercel configuration
+├── .htaccess                  # Apache rules
+├── .gitignore                 # Git exclusions
+├── .dockerignore              # Docker exclusions
+├── composer.json              # PHP dependencies
+└── README.md                  # Documentation (this file)
 ```
 
 ---
 
-## 💻 Installation et exécution
+## 💻 Installation & Execution
 
-### Prérequis
-- **Option 1 (Docker)** : Docker Desktop installé
-- **Option 2 (Local)** : PHP 8.1+, Apache/Nginx, ou serveur PHP intégré
-- **Option 3 (Vercel)** : Compte Vercel (gratuit)
+### Prerequisites
+- **Option 1 (Docker)**: Docker Desktop installed
+- **Option 2 (Local)**: PHP 8.1+, Apache/Nginx, or built-in PHP server
+- **Option 3 (Vercel)**: Vercel account (free)
 
-### 🐳 Option 1 : Avec Docker (Recommandé)
+### 🐳 Option 1: With Docker (Recommended)
 
 ```bash
-# 1. Cloner le dépôt
-git clone <repo-url>
+# 1. Clone the repository
+git clone https://github.com/5558965/5558965.github.io.git
 cd Portfolio
 
-# 2. Construire et lancer le conteneur
+# 2. Build and launch the container
 docker-compose up --build -d
 
-# 3. Accéder au site
-# Ouvrir http://localhost:8080 dans votre navigateur
+# 3. Access the site
+# Open http://localhost:8080 in your browser
 
-# 4. Arrêter le conteneur
+# 4. Stop the container
 docker-compose down
 ```
 
-### 💾 Option 2 : Exécution locale (sans Docker)
+### 💾 Option 2: Local execution (without Docker)
 
-#### Méthode A : Ouverture simple (visualisation uniquement)
+#### Method A: Simple opening (view only)
 
 ```bash
-# Depuis Git Bash / MSYS2 / UCRT64
+# From Git Bash / MSYS2 / UCRT64
 start index.html
 
-# Ou avec le chemin complet
+# Or with full path
 cmd.exe /c start index.html
 ```
 
-⚠️ **Note** : Le formulaire de contact ne fonctionnera pas avec cette méthode.
+⚠️ **Note**: The contact form will not work with this method.
 
-#### Méthode B : Avec serveur PHP (formulaire fonctionnel)
+#### Method B: With PHP server (functional form)
 
 ```bash
-# 1. Vérifier que PHP est installé
+# 1. Check that PHP is installed
 php -v
 
-# 2. Lancer le serveur PHP
+# 2. Launch PHP server
 php -S localhost:8000
 
-# 3. Accéder au site
-# Ouvrir http://localhost:8000 dans votre navigateur
+# 3. Access the site
+# Open http://localhost:8000 in your browser
 ```
 
-#### Méthode C : Avec Python (alternative)
+### ☁️ Option 3: Deployment on Vercel
 
 ```bash
-# Python 3.x
-python -m http.server 8000
-
-# Python 2.x
-python -m SimpleHTTPServer 8000
-
-# Accéder au site sur http://localhost:8000
-```
-
-⚠️ **Note** : Avec Python, le formulaire de contact ne fonctionnera pas (PHP requis).
-
-#### Méthode D : Avec Node.js / http-server
-
-```bash
-# 1. Installer http-server globalement (une seule fois)
-npm install -g http-server
-
-# 2. Lancer le serveur
-http-server -p 8000
-
-# 3. Accéder au site sur http://localhost:8000
-```
-
-### ☁️ Option 3 : Déploiement sur Vercel
-
-```bash
-# 1. Installer Vercel CLI
+# 1. Install Vercel CLI
 npm install -g vercel
 
-# 2. Se connecter à Vercel
+# 2. Connect to Vercel
 vercel login
 
-# 3. Déployer le projet
+# 3. Deploy the project
 vercel --prod
 
-# Le site sera accessible sur : https://<votre-projet>.vercel.app
+# The site will be accessible at: https://<your-project>.vercel.app
 ```
 
 ---
 
-## 📧 Configuration du formulaire de contact
+## 🔧 Contact Form Configuration
 
-Le fichier `contact.php` gère l'envoi d'emails avec deux méthodes :
+The `contact.php` file handles email sending with two methods:
 
-### Méthode 1 : SMTP avec PHPMailer (Recommandé)
+### Method 1: SMTP with PHPMailer (Recommended)
 
-1. **Installer PHPMailer** :
+1. **Install PHPMailer**:
 ```bash
 composer require phpmailer/phpmailer
 ```
 
-2. **Configurer les variables d'environnement** dans `docker-compose.yml` :
+2. **Configure environment variables** in `docker-compose.yml`:
 ```yaml
 environment:
   - SMTP_HOST=smtp.gmail.com
   - SMTP_PORT=587
-  - SMTP_USER=votre-email@gmail.com
-  - SMTP_PASS=votre-mot-de-passe-app
+  - SMTP_USER=your-email@gmail.com
+  - SMTP_PASS=your-app-password
   - SMTP_SECURE=tls
-  - CONTACT_TO_ADDRESS=destinataire@example.com
-  - MAIL_FROM_ADDRESS=no-reply@votre-domaine.com
+  - CONTACT_TO_ADDRESS=recipient@example.com
+  - MAIL_FROM_ADDRESS=no-reply@your-domain.com
   - MAIL_FROM_NAME="Portfolio Claver"
 ```
 
-### Méthode 2 : Fonction mail() PHP native
+### Method 2: Native PHP mail() function
 
-Si PHPMailer n'est pas installé, le script utilisera automatiquement `mail()` si disponible sur le serveur.
-
-### Sécurité du formulaire
-
-- ✅ **Tokens CSRF** pour prévenir les attaques
-- ✅ **Rate limiting** : max 5 soumissions par minute par IP
-- ✅ **Validation côté serveur** : email, longueur des champs
-- ✅ **Sanitization** : prévention d'injection d'en-têtes
-- ✅ **Headers sécurisés** : X-Mailer, Reply-To configurés
+If PHPMailer is not installed, the script will automatically use `mail()` if available on the server.
 
 ---
 
-## 📊 Système de tracking Telegram
+## 📊 Telegram Tracking System
 
-### Fonctionnalités
+### Features
 
-Le fichier `api/track.js` (Vercel serverless) envoie des notifications Telegram à chaque visite avec :
+The `api/track.js` file (Vercel serverless) sends Telegram notifications on each visit with:
 
-- 📍 **Géolocalisation IP** : pays, ville, timezone
-- 🌐 **Informations techniques** : navigateur, OS, appareil
-- 🗺️ **Position GPS précise** (si autorisée par le visiteur)
-- 📥 **Tracking téléchargement CV**
-- ⏱️ **Rate limiting** : 1 notification par IP toutes les 30 minutes
+- 📍 **IP Geolocation**: country, city, timezone
+- 🌐 **Technical information**: browser, OS, device
+- 🗺️ **Precise GPS position** (if authorized by visitor)
+- 📥 **CV download tracking**
+- ⏱️ **Rate limiting**: 1 notification per IP every 30 minutes
 
 ### Configuration
 
-1. **Créer un bot Telegram** : parler à [@BotFather](https://t.me/BotFather)
-2. **Récupérer le token** : ressemble à `123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11`
-3. **Obtenir votre Chat ID** : parler à [@userinfobot](https://t.me/userinfobot)
-4. **Configurer les variables d'environnement** sur Vercel :
+1. **Create a Telegram bot**: talk to [@BotFather](https://t.me/BotFather)
+2. **Get the token**: looks like `123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11`
+3. **Get your Chat ID**: talk to [@userinfobot](https://t.me/userinfobot)
+4. **Configure environment variables** on Vercel:
    ```
-   TELEGRAM_BOT_TOKEN=votre-token
-   TELEGRAM_CHAT_ID=votre-chat-id
+   TELEGRAM_BOT_TOKEN=your-token
+   TELEGRAM_CHAT_ID=your-chat-id
    ```
-
-### Événements trackés
-
-| Événement | Description |
-|-----------|-------------|
-| **Visite standard** | Envoi des infos visiteur + géolocalisation IP |
-| **GPS précis** | Position exacte + carte Google Maps interactive |
-| **Téléchargement CV** | Notification instantanée avec localisation |
 
 ---
 
-## 🌟 Caractéristiques techniques
+## 🌟 Technical Features
 
-### Performance & Optimisation
-- ✅ **Images WebP** avec fallback PNG/JPG (81.1% plus léger)
-- ✅ **Lazy loading** automatique des images (sauf hero)
-- ✅ **Préchargement des polices** Google Fonts
-- ✅ **Sprites CSS** pour certaines icônes
-- ✅ **Minification** possible des assets
-- ✅ **CDN** pour Bootstrap, Font Awesome, jQuery
-- ✅ **Google Analytics 4** intégré
+### Performance & Optimization
+- ✅ **WebP images** with PNG/JPG fallback (81.1% lighter)
+- ✅ **Lazy loading** automatic for images (except hero)
+- ✅ **Font preloading** Google Fonts
+- ✅ **CSS sprites** for certain icons
+- ✅ **Asset minification** possible
+- ✅ **CDN** for Bootstrap, Font Awesome, jQuery
+- ✅ **Google Analytics 4** integrated
 
-### Animations & Effets
-- ✨ **Smooth scroll** sur tous les liens d'ancrage
-- ✨ **Compteurs animés** dans la section hero (5 ans, 10+ projets)
-- ✨ **Timeline interactive** avec badges animés (pulse glow)
-- ✨ **Particules 3D** avec Three.js dans la section Projets
-- ✨ **Hover effects** sur cartes, boutons et liens
-- ✨ **Scroll-to-top button** flottant et animé
+### Animations & Effects
+- ✨ **Smooth scroll** on all anchor links
+- ✨ **Animated counters** in hero section (5 years, 10+ projects)
+- ✨ **Interactive timeline** with animated badges (pulse glow)
+- ✨ **3D particles** with Three.js in Projects section
+- ✨ **Hover effects** on cards, buttons and links
+- ✨ **Scroll-to-top button** floating and animated
 
-### Accessibilité
-- ♿ **Attributs ARIA** sur éléments interactifs
-- ♿ **Focus visible** pour navigation clavier
-- ♿ **Alt text** sur toutes les images
-- ♿ **Contraste des couleurs** respecté
-- ♿ **Structure sémantique** HTML5
+### Accessibility
+- ♿ **ARIA attributes** on interactive elements
+- ♿ **Visible focus** for keyboard navigation
+- ♿ **Alt text** on all images
+- ♿ **Color contrast** respected
+- ♿ **Semantic HTML5** structure
 
 ### SEO
-- 🔍 **Meta tags** Open Graph pour réseaux sociaux
-- 🔍 **Twitter Cards** pour aperçus sur Twitter
-- 🔍 **Balises meta** description, keywords, author
-- 🔍 **Favicon** configuré
-- 🔍 **URLs canoniques** (via Vercel)
+- 🔍 **Open Graph meta tags** for social networks
+- 🔍 **Twitter Cards** for Twitter previews
+- 🔍 **Meta tags** description, keywords, author
+- 🔍 **Favicon** configured
+- 🔍 **Canonical URLs** (via Vercel)
 
 ---
 
-## 🔧 Configuration avancée
+## 🔧 Advanced Configuration
 
-### Variables d'environnement
+### Environment Variables
 
-Créez un fichier `.env` (ou configurez dans Vercel/Docker) :
+Create a `.env` file (or configure in Vercel/Docker):
 
 ```env
 # Email
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
-SMTP_USER=votre-email@gmail.com
-SMTP_PASS=votre-mot-de-passe-app
+SMTP_USER=your-email@gmail.com
+SMTP_PASS=your-app-password
 SMTP_SECURE=tls
-CONTACT_TO_ADDRESS=destinataire@example.com
-MAIL_FROM_ADDRESS=no-reply@votre-domaine.com
+CONTACT_TO_ADDRESS=recipient@example.com
+MAIL_FROM_ADDRESS=no-reply@your-domain.com
 MAIL_FROM_NAME="Portfolio Claver"
 
 # Telegram
@@ -375,107 +344,108 @@ TELEGRAM_BOT_TOKEN=123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11
 TELEGRAM_CHAT_ID=123456789
 ```
 
-### Personnalisation des couleurs
+### Color Customization
 
-Dans `style.css`, modifiez les variables CSS :
+In `style.css`, modify CSS variables:
 
 ```css
 :root {
-    --primary-color: #d82c2e;    /* Rouge principal */
-    --secondary-color: #6c757d;   /* Gris secondaire */
-    --dark-color: #343a40;        /* Fond sombre */
-    --light-color: #f8f9fa;       /* Fond clair */
+    --primary-color: #d82c2e;    /* Main red */
+    --secondary-color: #6c757d;   /* Secondary gray */
+    --dark-color: #343a40;        /* Dark background */
+    --light-color: #f8f9fa;       /* Light background */
 }
 ```
 
 ---
 
-## 🐛 Débogage
+## 🐛 Debugging
 
-### Problème : Le formulaire ne s'envoie pas
+### Problem: Form doesn't send
 
-**Solutions** :
-1. Vérifier que PHP est bien installé et configuré
-2. Vérifier les logs PHP : `tail -f /var/log/apache2/error.log`
-3. Tester les variables SMTP dans `contact.php`
-4. Vérifier que le port 587 (SMTP) n'est pas bloqué
+**Solutions**:
+1. Check that PHP is installed and configured
+2. Check PHP logs: `tail -f /var/log/apache2/error.log`
+3. Test SMTP variables in `contact.php`
+4. Check that port 587 (SMTP) is not blocked
 
-### Problème : Les notifications Telegram ne fonctionnent pas
+### Problem: Telegram notifications don't work
 
-**Solutions** :
-1. Vérifier que le token et chat ID sont corrects
-2. Tester l'API manuellement :
+**Solutions**:
+1. Check that token and chat ID are correct
+2. Test the API manually:
    ```bash
    curl "https://api.telegram.org/bot<TOKEN>/getMe"
    ```
-3. Vérifier les logs Vercel : `vercel logs`
-4. Vérifier que la fonction serverless est bien déployée
+3. Check Vercel logs: `vercel logs`
+4. Check that the serverless function is deployed
 
-### Problème : Images non chargées
+### Problem: Images not loading
 
-**Solutions** :
-1. Vérifier que le dossier `images/` contient bien 74 fichiers
-2. Vérifier les permissions des fichiers : `chmod -R 755 images/`
-3. Vérifier les chemins relatifs dans `index.html`
-
----
-
-## 📈 Améliorations futures
-
-### Court terme
-- [x] Ajouter un **mode sombre** (dark mode toggle) ✅ **FAIT**
-- [x] Implémenter **i18n** (version FR/EN) ✅ **FAIT**
-- [x] Ajouter **Google Analytics** pour le tracking ✅ **FAIT**
-- [x] Optimiser les images (WebP, formats modernes) ✅ **FAIT**
-- [ ] Créer une **API REST** pour les projets (base de données)
-- [ ] Ajouter de **vrais témoignages LinkedIn** (voir TESTIMONIALS-GUIDE.md)
-
-### Moyen terme
-- [ ] Migrer vers **React/Next.js** pour meilleure maintenabilité
-- [ ] Ajouter un **blog** avec Markdown
-- [ ] Implémenter **PWA** (Progressive Web App)
-- [ ] Créer un **CMS headless** pour gérer le contenu
-- [ ] Ajouter des **tests automatisés** (Jest, Playwright)
-
-### Long terme
-- [ ] Backend **Node.js/Express** ou **Laravel API**
-- [ ] **Authentification** pour section admin
-- [ ] **Dashboard analytics** personnalisé
-- [ ] **CI/CD** avec GitHub Actions
-- [ ] **Monitoring** avec Sentry ou LogRocket
+**Solutions**:
+1. Check that the `images/` folder contains 74 files
+2. Check file permissions: `chmod -R 755 images/`
+3. Check relative paths in `index.html` and `index-en.html`
 
 ---
 
-## 👨‍💻 Auteur
+## 📈 Future Improvements
+
+### Short term
+- [x] Add **dark mode** (dark mode toggle) ✅ **DONE**
+- [x] Implement **i18n** (FR/EN version) ✅ **DONE**
+- [x] Add **Google Analytics** for tracking ✅ **DONE**
+- [x] Optimize images (WebP, modern formats) ✅ **DONE**
+- [x] Complete English translation (127 fixes) ✅ **DONE**
+- [ ] Create a **REST API** for projects (database)
+- [ ] Add **real LinkedIn testimonials** (see TESTIMONIALS-GUIDE.md)
+
+### Medium term
+- [ ] Migrate to **React/Next.js** for better maintainability
+- [ ] Add a **blog** with Markdown
+- [ ] Implement **PWA** (Progressive Web App)
+- [ ] Create a **headless CMS** to manage content
+- [ ] Add **automated tests** (Jest, Playwright)
+
+### Long term
+- [ ] Backend **Node.js/Express** or **Laravel API**
+- [ ] **Authentication** for admin section
+- [ ] Custom **analytics dashboard**
+- [ ] **CI/CD** with GitHub Actions
+- [ ] **Monitoring** with Sentry or LogRocket
+
+---
+
+## 👨‍💻 Author
 
 **Claver Kouakou Kouame**
 
-- 🌐 Portfolio : [https://5558965-github-io.vercel.app](https://5558965-github-io.vercel.app)
-- 📧 Email : claverkouame04@gmail.com
-- 📱 Téléphone : +225 07 48 20 88 65
-- 💼 LinkedIn : [Claver Kouakou](https://www.linkedin.com/in/kouame-claver-kouakou-525b721ab)
-- 🐙 GitHub : [@5558965](https://github.com/5558965)
+- 🌐 Portfolio: [https://5558965-github-io.vercel.app](https://5558965-github-io.vercel.app)
+- 📧 Email: claverkouame04@gmail.com
+- 📱 Phone: +225 07 48 20 88 65
+- 💼 LinkedIn: [Claver Kouakou](https://www.linkedin.com/in/kouame-claver-kouakou-525b721ab)
+- 🐙 GitHub: [@5558965](https://github.com/5558965)
 
-### Profil
-- ⚡ **Développeur Full Stack** React/Laravel/Node.js
+### Profile
+- ⚡ **Full Stack Developer** React/Laravel/Node.js
 - ☁️ **DevOps/Cloud Engineer** AWS Solutions Architect
-- 🎓 **Certifications** : AWS, Cisco CCNA, CompTIA Security+
-- 💼 **5 ans d'expérience** dans 8 entreprises différentes
-- 🚀 **10+ projets** livrés en production
+- 🎓 **Certifications**: AWS, Cisco CCNA, CompTIA Security+
+- 💼 **5 years of experience** in 8 different companies
+- 🚀 **10+ projects** delivered to production
 
 ---
 
-## 📄 Licence
+## 📄 License
 
-Ce projet est à usage personnel. Tous droits réservés © 2024 Claver Kouakou Kouame.
+This project is for personal use. All rights reserved © 2024-2026 Claver Kouakou Kouame.
 
-**Note** : Les images, logos et contenus de ce portfolio appartiennent à leurs propriétaires respectifs.
+**Note**: Images, logos and content in this portfolio belong to their respective owners.
 
 ---
 
-## 🙏 Remerciements
+## 🙏 Acknowledgments
 
-Merci aux technologies et ressources utilisées :
+Thanks to the technologies and resources used:
 - [Bootstrap](https://getbootstrap.com/)
 - [Font Awesome](https://fontawesome.com/)
 - [AOS Library](https://michalsnik.github.io/aos/)
@@ -486,10 +456,39 @@ Merci aux technologies et ressources utilisées :
 
 ---
 
+## 📝 Changelog
+
+### v2.1.0 - December 16, 2026
+- 🌍 **127 English fixes applied** to index-en.html
+- ✅ All French text translated to English (sections, buttons, comments)
+- ✅ Meta tags SEO completely in English
+- ✅ 6 images renamed (removed spaces in filenames)
+- ✅ 15 spelling/grammar errors corrected
+- ✅ Alt text for all images in English
+- ✅ JavaScript console messages translated
+- ✅ HTML/CSS/JS comments translated
+- 🧹 **13 unnecessary files deleted** (cleanup)
+- 📄 **README.md updated** with all recent changes
+
+### v2.0.0 - January 2025
+- 🌍 Bilingual site (FR/EN) with language toggle
+- 🌙 Dark mode with localStorage preference
+- ⚡ WebP images (81.1% lighter)
+- 📊 Google Analytics 4 integration
+- 🎨 Enhanced UI with animations
+
+### v1.0.0 - 2024
+- 🚀 Initial portfolio launch
+- 📱 Responsive design
+- 📧 Contact form
+- 📊 Telegram tracking
+
+---
+
 <div align="center">
 
-**⭐ Si ce projet vous plaît, n'hésitez pas à lui donner une étoile ! ⭐**
+**⭐ If you like this project, don't hesitate to give it a star! ⭐**
 
-*Fait avec ❤️ par Claver Kouakou Kouame*
+*Made with ❤️ by Claver Kouakou Kouame*
 
 </div>
