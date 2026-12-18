@@ -17,14 +17,21 @@ Portfolio personnel professionnel de **Claver Kouakou Kouame** - Développeur We
 ## ✨ Dernières Mises à Jour (Décembre 2026)
 
 ### 🌍 Version Anglaise Complètement Corrigée
-- ✅ **127 problèmes corrigés** dans index-en.html
+- ✅ **150+ problèmes corrigés** dans index-en.html (toutes traductions FR→EN)
 - ✅ **Meta tags SEO** entièrement traduits en anglais (og:title, og:description, etc.)
 - ✅ **Tous les textes français** traduits (sections, boutons, commentaires HTML/CSS/JS)
 - ✅ **6 images renommées** pour supprimer les espaces dans les noms de fichiers
 - ✅ **Alt text** de toutes les images en anglais
-- ✅ **Fautes d'orthographe** corrigées (15 fixes)
+- ✅ **15+ fautes d'orthographe** corrigées
 - ✅ **Messages console JavaScript** traduits en anglais
-- ✅ **Commentaires code** (HTML, CSS, JS) en anglais
+- ✅ **Commentaires code** (HTML, CSS, JS) 100% en anglais
+- ✅ **Typo JavaScript corrigé** : byentElement → parentElement
+- ✅ **Image cassée corrigée** : development-projects.png → Développement & Projets.png
+- ✅ **Dates traduites** : Fév. → Feb., Juil. → Jul.
+- ✅ **Titres professionnels** : Opérateur de Saisie → Data Entry Operator
+- ✅ **Descriptions services** : tous les textes FR→EN
+- ✅ **Section éducation** : Cybersécurité → Cybersecurity
+- ✅ **Projets** : toutes les descriptions et commentaires en anglais
 
 ### 🧹 Nettoyage du Projet
 - ✅ **13 fichiers inutiles supprimés** :
@@ -65,7 +72,7 @@ Site portfolio/CV moderne, **bilingue (FR/EN)**, ultra-optimisé avec :
 | Version | Fichier | URL | Statut |
 |---------|---------|-----|--------|
 | 🇫🇷 **Français** | `index.html` | [https://5558965-github-io.vercel.app/](https://5558965-github-io.vercel.app/) | ✅ Opérationnel |
-| 🇬🇧 **English** | `index-en.html` | [https://5558965-github-io.vercel.app/index-en.html](https://5558965-github-io.vercel.app/index-en.html) | ✅ Corrigé (127 fixes) |
+| 🇬🇧 **English** | `index-en.html` | [https://5558965-github-io.vercel.app/index-en.html](https://5558965-github-io.vercel.app/index-en.html) | ✅ Fully Corrected (150+ fixes) |
 
 ---
 
@@ -457,6 +464,18 @@ Thanks to the technologies and resources used:
 ---
 
 ## 📝 Changelog
+
+### v2.2.0 - December 17, 2026
+- 🌍 **150+ English fixes applied** to index-en.html (complete FR→EN translation)
+- ✅ All remaining French text translated (data analysis, services, comments)
+- ✅ Fixed JavaScript typo: byentElement → parentElement
+- ✅ Fixed broken image: development-projects.png → Développement & Projets.png
+- ✅ All job titles, dates, locations translated
+- ✅ All service descriptions translated
+- ✅ All HTML/CSS/JavaScript comments translated
+- ✅ All project comments and descriptions translated
+- ✅ Security certification items translated
+- ✅ Zero French words remaining in English version
 
 ### v2.1.0 - December 16, 2026
 - 🌍 **127 English fixes applied** to index-en.html
