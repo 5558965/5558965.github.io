@@ -1684,7 +1684,7 @@
                 const target = parseInt(percentElement.getAttribute('data-target')) || 0;
                 console.log(`🎯 Compétence #${index}: ${target}%`);
                 
-                // Délai progressif pour effet cascade
+                // Progressive delay for cascade effect
                 setTimeout(() => {
                     let current = 0;
                     const increment = target / 50;
@@ -1723,7 +1723,7 @@
                     }
                 });
             }, { 
-                threshold: 0.1,  // Très bas pour déclencher tôt
+                threshold: 0.1,  // Very low to trigger early
                 rootMargin: '50px' // Starts 50px before being visible
             });
             
@@ -1942,7 +1942,7 @@
         }
 
         /* Reset old timeline styles - GOD MODE ! */
-        /* CACHE ABSOLUMENT TOUT .timeline-badge DANS L'UNIVERS ENTIER ! */
+        /* ABSOLUTELY HIDE ALL .timeline-badge IN THE ENTIRE UNIVERSE! */
         .timeline-badge,
         * .timeline-badge,
         .timeline li .timeline-badge,
@@ -2144,7 +2144,7 @@
             }
         }
 
-        /* Pas de Flèche sur l'item vide */
+        /* No Arrow on empty item */
         .new-timeline .new-item-empty .new-panel::after,
         .new-timeline .new-item-empty .new-panel::before {
             display: none !important;
@@ -2689,7 +2689,7 @@
                             </div>
                             <p class="exp-period"> De Dec. 2022 – June 2023 &nbsp;|&nbsp; Ivory Coast, Abidjan</p>
                             <ul class="exp-tasks">
-                                <li>→ Activités liées à l'ingénierie radio et informatique sur différents sites.</li>
+                                <li>→ Activities related to radio and IT engineering on various sites.</li>
                                 <li>→ Optimization of 2G, 3G and 4G technologies.</li>
                                 <li>→ Projects : NOKIA, ZTE CORPORATION.</li>
                                 <li>📊 <strong>+200 sites</strong> radio traités · Technologies 2G, 3G, 4G</li>
@@ -2824,7 +2824,7 @@
             transition: transform 0.4s ease;
         }
 
-        /* Effet de brillance au survol */
+        /* Gloss effect on hover */
         .exp-card::after {
             content: '';
             position: absolute;
@@ -3084,7 +3084,7 @@
             transform: scale(1.05);
         }
 
-        /* Responsive : réduire la largeur des cartes sur mobile */
+        /* Responsive: reduce card width on mobile */
         @media (max-width: 576px) {
             .exp-card {
                 width: calc(100vw - 48px);
@@ -3196,7 +3196,7 @@
                 thumb.style.width = thumbW + 'px';
                 thumb.style.left  = leftPx + 'px';
 
-                // Pastille centrée sur le thumb
+                // Badge centered on thumb
                 counter.style.left = (leftPx + thumbW / 2) + 'px';
 
                 // Numéro de carte visible
@@ -3224,7 +3224,7 @@
                 outer.scrollLeft = scrollLeft - (x - startX);
             });
 
-            // Clic sur la track pour naviguer
+            // Click on track to navigate
             document.querySelector('.exp-scrollbar-track').addEventListener('click', (e) => {
                 const track = e.currentTarget;
                 const rect = track.getBoundingClientRect();
@@ -3850,7 +3850,7 @@
             <div class="section-header text-center mb-5">
                 <div class="divider bg-white mx-auto mb-3" style="width:80px; height:3px;"></div>
                 <h2 class="display-5 fw-bold text-white mt-0">Mes Services</h2>
-                <p class="lead text-white opacity-80">Ce que je peux faire pour vous</p>
+                <p class="lead text-white opacity-80">What I can do for you</p>
             </div>
             <div class="row g-4">
                 <div class="col-md-4">
@@ -4573,7 +4573,7 @@
             <div class="row">
                 <div class="col-12">
                     <div class="portfolio-filters text-center mb-4">
-                        <button class="filter-btn active" data-filter="*">Tous</button>
+                        <button class="filter-btn active" data-filter="*">All</button>
                         <button class="filter-btn" data-filter=".web">Web</button>
                         <button class="filter-btn" data-filter=".mobile">Mobile</button>
                         <button class="filter-btn" data-filter=".design">Design</button>
@@ -5232,9 +5232,9 @@
                             <div class="quote-icon mb-3">
                                 <i class="fas fa-quote-left text-primary fa-2x opacity-25"></i>
                             </div>
-                            <p class="lead fst-italic mb-4 px-3 text-light">"Claver est tout simplement exceptionnel. His work on Google Translate revolutionized our approach to languages. A talented and visionary Developer."</p>
+                            <p class="lead fst-italic mb-4 px-3 text-light">"Claver is simply exceptional. His work on Google Translate revolutionized our approach to languages. A talented and visionary Developer."</p>
                             <h4 class="fw-bold mb-1 text-white">Larry Page</h4>
-                            <p class="text-light">Co-fondateur de Google</p>
+                            <p class="text-light">Co-founder of Google</p>
                             <div class="stars mt-3">
                                 <i class="fas fa-star text-warning"></i>
                                 <i class="fas fa-star text-warning"></i>
@@ -5259,9 +5259,9 @@
                             <div class="quote-icon mb-3">
                                 <i class="fas fa-quote-left text-primary fa-2x opacity-25"></i>
                             </div>
-                            <p class="lead fst-italic mb-4 px-3 text-light">"Working with Claver was a revelation. Son implémentation du bouton Share a considérablement augmenté notre engagement. Un professionnel hors pair."</p>
+                            <p class="lead fst-italic mb-4 px-3 text-light">"Working with Claver was a revelation. His implementation of the Share button significantly increased our engagement. An outstanding professional."</p>
                             <h4 class="fw-bold mb-1 text-white">Mark Zuckerberg</h4>
-                            <p class="text-light">PDG de Facebook</p>
+                            <p class="text-light">CEO of Facebook</p>
                             <div class="stars mt-3">
                                 <i class="fas fa-star text-warning"></i>
                                 <i class="fas fa-star text-warning"></i>
@@ -5314,7 +5314,7 @@
 </section>
 
 <style>
-    /* Styles spécifiques pour la section recommandations */
+    /* Specific styles for recommendations section */
     #recommendations {
         background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
     }
@@ -5475,7 +5475,7 @@
     .contact-card h3 { color: #1a1a2e; font-weight: 700; }
     .contact-card p  { color: #555; font-size: 0.92rem; }
 
-    /* ===== SUPPRIMER TOUS LES FOCUS-RING BLEUS BOOTSTRAP ===== */
+    /* ===== REMOVE ALL BLUE BOOTSTRAP FOCUS-RINGS ===== */
     *:focus,
     *:focus-visible,
     *:focus-within,
@@ -5490,7 +5490,7 @@
         border-color: inherit !important;
     }
 
-    /* Encadré CONTACT actif dans la navbar */
+    /* Active CONTACT frame in navbar */
     .navbar .nav-link.active,
     .navbar .nav-item.active .nav-link {
         outline: none !important;
@@ -5945,9 +5945,9 @@
                 </div>
                 <div class="modal-footer border-0">
                     <a href="https://maps.google.com/?q=Cocody+Riviera+Bonoumin+Abidjan" target="_blank" class="btn btn-primary rounded-pill px-4">
-                        <i class="fas fa-external-link-alt me-2"></i>Ouvrir dans Google Maps
+                        <i class="fas fa-external-link-alt me-2"></i>Open in Google Maps
                     </a>
-                    <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Fermer</button>
+                    <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
                 </div>
             </div>
         </div>
@@ -6211,9 +6211,9 @@
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="script.js"></script>
 
-  <!-- Fix définitif : supprimer tous les focus-ring et bordures bleues Bootstrap -->
+  <!-- Final fix: remove all focus-ring and blue Bootstrap borders -->
   <style>
-    /* Neutralise Bootstrap 5 focus-ring sur TOUT */
+    /* Neutralize Bootstrap 5 focus-ring on EVERYTHING */
     *, *::before, *::after {
       --bs-focus-ring-width: 0px !important;
       --bs-focus-ring-color: transbyent !important;
@@ -6231,7 +6231,7 @@
       box-shadow: none !important;
       border-color: transbyent !important;
     }
-    /* Encadré bleu Bootstrap scroll-spy sur navbar */
+    /* Blue Bootstrap scroll-spy frame on navbar */
     .navbar-nav .nav-link.active,
     .navbar-nav .nav-item.active .nav-link {
       outline: 0 !important;
@@ -6304,7 +6304,7 @@
                 byticle.style.animationDelay = `${delay}s`;
                 byticle.style.opacity = Math.random() * 0.7 + 0.1;
                 
-                // Ajouter un léger flou pour un effet plus doux
+                // Add slight blur for softer effect
                 byticle.style.filter = `blur(${Math.random() * 2}px)`;
                 
                 container.appendChild(byticle);
