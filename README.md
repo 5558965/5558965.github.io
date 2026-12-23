@@ -14,7 +14,18 @@ Portfolio personnel professionnel de **Claver Kouakou Kouame** - Développeur We
 
 ---
 
-## ✨ Dernières Mises à Jour (17 Décembre 2024)
+## ✨ Dernières Mises à Jour (18 Décembre 2024)
+
+### 🐛 Correction Critique des Images (v2.2.1)
+- 🔧 **Analyse profonde effectuée** : identification de la corruption du fichier index.html
+- ✅ **Fichier index.html restauré** : 1756 lignes → 6432 lignes (fichier complet)
+- ✅ **75 espaces manquants corrigés** dans les balises img src
+- ✅ **43 fichiers avec double extension renommés** : `.png.png` → `.png`, `.png.webp` → `.webp`
+- ✅ **17 fichiers inutilisés supprimés** : économie de ~1 MB d'espace
+- ✅ **Toutes les images fonctionnelles** : AELITE, Tailwind, Monitoring & CI, Odoo, React, etc.
+- ✅ **Version française synchronisée** avec version anglaise (6432 lignes chacune)
+- 📊 **Audit complet** : 219 images utilisées, 147 fichiers présents, 17 supprimés
+- 🧹 **Scripts de correction créés** : fix_html.py, check_images.py
 
 ### 🌍 Version Anglaise 100% Complète (v2.2.0)
 - ✅ **170+ corrections appliquées** dans index-en.html
@@ -152,13 +163,15 @@ Portfolio/
 │   ├── certificate*.png       # Certifications
 │   ├── carentci.png           # Projects
 │   └── ...
-├── scripts/                   # Utility scripts (6 files conservés)
+├── scripts/                   # Utility scripts (8 files conservés)
 │   ├── convert-to-webp.py               # Image conversion to WebP format
 │   ├── generate-cv-docx.py              # CV DOCX generator
 │   ├── generate-cv-exact-match.py       # CV DOCX with exact match
 │   ├── verify-animations.js             # Animation verification script
 │   ├── fix-en-animation.ps1             # PowerShell animation fix utility
-│   └── rename-images.ps1                # PowerShell image rename utility
+│   ├── rename-images.ps1                # PowerShell image rename utility
+│   ├── fix_html.py                      # HTML src spacing fix script
+│   └── check_images.py                  # Unused images detection script
 ├── .agents/
 │   └── tasks/
 │       └── english-version-audit-2026-10-27.md  # Complete quality audit
@@ -476,6 +489,16 @@ Thanks to the technologies and resources used:
 ---
 
 ## 📝 Changelog
+
+### v2.2.1 - 18 Décembre 2024
+- 🐛 **Correction critique** : fichier index.html restauré (tronqué 1756 → 6432 lignes complètes)
+- 🔧 **75 espaces manquants** ajoutés dans les attributs src des images
+- 🗑️ **17 fichiers inutilisés supprimés** (Ceertificat.png, DigitalShop.png, etc.) - ~1 MB libéré
+- 🔄 **43 fichiers renommés** pour supprimer les doubles extensions (.png.png → .png)
+- ✅ **Toutes les images fonctionnelles** : logos entreprises, stack technique, certifications
+- 📊 **Analyse images** : 219 images utilisées sur 147 fichiers (audit complet)
+- 🧹 **Scripts utilitaires** : fix_html.py, check_images.py ajoutés
+- ✅ **Version française synchronisée** avec version anglaise (tailles identiques)
 
 ### v2.2.0 - 17 Décembre 2024
 - 🌍 **170+ corrections anglaises** appliquées à index-en.html (traduction FR→EN complète)
