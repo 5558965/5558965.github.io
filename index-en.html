@@ -6529,5 +6529,252 @@
     })();
     </script>
     <!-- ===== END SCROLL TO TOP ===== -->
+
+    <!-- ===== CHRISTMAS ANIMATIONS ===== -->
+    <!-- Christmas lights -->
+    <div class="christmas-lights">
+        <ul class="lightrope"></ul>
+    </div>
+
+    <!-- Snowflakes -->
+    <div class="snowflakes" aria-hidden="true"></div>
+
+    <!-- Christmas ornament -->
+    <div class="christmas-ornament">
+        <div class="ornament-ball"></div>
+        <div class="ornament-string"></div>
+    </div>
+
+    <style>
+        /* Christmas lights */
+        .christmas-lights {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 10000;
+            pointer-events: none;
+        }
+
+        .lightrope {
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            position: absolute;
+            z-index: 1;
+            margin: -15px 0 0 0;
+            padding: 0;
+            pointer-events: none;
+            width: 100%;
+        }
+
+        .lightrope li {
+            position: relative;
+            animation-fill-mode: both;
+            animation-iteration-count: infinite;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: block;
+            width: 12px;
+            height: 28px;
+            border-radius: 50%;
+            margin: 20px;
+            display: inline-block;
+            background: #00f7a5;
+            box-shadow: 0px 4.6666666667px 24px 3px #00f7a5;
+            animation-name: flash-1;
+            animation-duration: 2s;
+        }
+
+        .lightrope li:nth-child(2n+1) {
+            background: cyan;
+            box-shadow: 0px 4.6666666667px 24px 3px rgba(0, 255, 255, 0.5);
+            animation-name: flash-2;
+            animation-duration: 0.4s;
+        }
+
+        .lightrope li:nth-child(4n+2) {
+            background: #f70094;
+            box-shadow: 0px 4.6666666667px 24px 3px #f70094;
+            animation-name: flash-3;
+            animation-duration: 1.1s;
+        }
+
+        .lightrope li:nth-child(odd) {
+            animation-duration: 1.8s;
+        }
+
+        .lightrope li:nth-child(3n+1) {
+            animation-duration: 1.4s;
+        }
+
+        .lightrope li:before {
+            content: "";
+            position: absolute;
+            background: #222;
+            width: 10px;
+            height: 9.3333333333px;
+            border-radius: 3px;
+            top: -4.6666666667px;
+            left: 1px;
+        }
+
+        .lightrope li:after {
+            content: "";
+            top: -14px;
+            left: 9px;
+            position: absolute;
+            width: 52px;
+            height: 18.6666666667px;
+            border-bottom: solid #222 2px;
+            border-radius: 50%;
+        }
+
+        .lightrope li:last-child:after {
+            content: none;
+        }
+
+        .lightrope li:first-child {
+            margin-left: -40px;
+        }
+
+        @keyframes flash-1 {
+            0%, 100% { background: #00f7a5; box-shadow: 0px 4.6666666667px 24px 3px #00f7a5; }
+            50% { background: rgba(0, 247, 165, 0.4); box-shadow: 0px 4.6666666667px 24px 3px rgba(0, 247, 165, 0.2); }
+        }
+
+        @keyframes flash-2 {
+            0%, 100% { background: cyan; box-shadow: 0px 4.6666666667px 24px 3px cyan; }
+            50% { background: rgba(0, 255, 255, 0.4); box-shadow: 0px 4.6666666667px 24px 3px rgba(0, 255, 255, 0.2); }
+        }
+
+        @keyframes flash-3 {
+            0%, 100% { background: #f70094; box-shadow: 0px 4.6666666667px 24px 3px #f70094; }
+            50% { background: rgba(247, 0, 148, 0.4); box-shadow: 0px 4.6666666667px 24px 3px rgba(247, 0, 148, 0.2); }
+        }
+
+        /* Snowflakes */
+        .snowflakes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #fff;
+            font-size: 1em;
+            font-family: Arial, sans-serif;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+            animation: fall linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Christmas ornament */
+        .christmas-ornament {
+            position: fixed;
+            top: 60px;
+            right: 30px;
+            z-index: 9998;
+            pointer-events: none;
+            animation: swing 3s ease-in-out infinite;
+        }
+
+        .ornament-string {
+            width: 2px;
+            height: 40px;
+            background: #666;
+            margin: 0 auto;
+        }
+
+        .ornament-ball {
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle at 30% 30%, #ff4757, #d82c2e);
+            border-radius: 50%;
+            box-shadow: 
+                inset -5px -5px 10px rgba(0,0,0,0.3),
+                inset 5px 5px 10px rgba(255,255,255,0.3),
+                0 10px 20px rgba(216, 44, 46, 0.4);
+            position: relative;
+        }
+
+        .ornament-ball::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            width: 15px;
+            height: 15px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            filter: blur(2px);
+        }
+
+        @keyframes swing {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .christmas-ornament {
+                right: 10px;
+                top: 70px;
+            }
+            
+            .ornament-ball {
+                width: 45px;
+                height: 45px;
+            }
+            
+            .lightrope li {
+                width: 8px;
+                height: 20px;
+                margin: 15px;
+            }
+        }
+    </style>
+
+    <script>
+        // Generate christmas lights
+        document.addEventListener('DOMContentLoaded', function() {
+            const lightrope = document.querySelector('.lightrope');
+            const numLights = Math.ceil(window.innerWidth / 80);
+            
+            for (let i = 0; i < numLights; i++) {
+                const li = document.createElement('li');
+                lightrope.appendChild(li);
+            }
+
+            // Generate snowflakes
+            const snowflakesContainer = document.querySelector('.snowflakes');
+            const numSnowflakes = 50;
+            
+            for (let i = 0; i < numSnowflakes; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                snowflake.innerHTML = '❄';
+                snowflake.style.left = Math.random() * 100 + '%';
+                snowflake.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                snowflake.style.animationDelay = Math.random() * 5 + 's';
+                snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+                snowflakesContainer.appendChild(snowflake);
+            }
+        });
+    </script>
+    <!-- ===== END CHRISTMAS ANIMATIONS ===== -->
 </body>
 </html>
