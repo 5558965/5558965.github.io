@@ -1453,7 +1453,9 @@
                             <p class="text-white mt-2 mb-0 small">Linux</p>
                         </div>
                         <div class="text-center skill-icon-item">
-                            <div class="skill-circle"><span style="color:#326CE5;font-weight:900;font-size:0.85rem;">K8s</span></div>
+                            <div class="skill-circle">
+                                <img src="images/Kubernetes.webp" alt="Kubernetes" style="width:2rem;height:2rem;object-fit:contain;">
+                            </div>
                             <p class="text-white mt-2 mb-0 small">Kubernetes</p>
                         </div>
                     </div>
@@ -5993,8 +5995,8 @@
     /* Toggle Dark Mode */
     .theme-toggle {
         position: fixed;
-        bottom: 110px;
-        right: 30px;
+        bottom: 30px;
+        left: 30px;
         width: 55px;
         height: 55px;
         border-radius: 50%;
@@ -6028,7 +6030,7 @@
     /* Bouton Scroll to Top */
     .scroll-to-top {
         position: fixed;
-        bottom: 180px;
+        bottom: 80px;
         right: 30px;
         width: 55px;
         height: 55px;
@@ -6062,7 +6064,7 @@
     /* Bouton WhatsApp Flottant */
     .whatsapp-float {
         position: fixed;
-        bottom: 250px;
+        bottom: 150px;
         right: 30px;
         width: 55px;
         height: 55px;
@@ -6098,23 +6100,28 @@
     /* Responsive */
     @media (max-width: 768px) {
         .scroll-to-top,
-        .whatsapp-float,
-        .theme-toggle {
+        .whatsapp-float {
             right: 20px;
             width: 50px;
             height: 50px;
         }
         
+        .theme-toggle {
+            left: 20px;
+            width: 50px;
+            height: 50px;
+        }
+        
         .scroll-to-top {
-            bottom: 160px;
+            bottom: 70px;
         }
         
         .whatsapp-float {
-            bottom: 220px;
+            bottom: 130px;
         }
         
         .theme-toggle {
-            bottom: 100px;
+            bottom: 20px;
         }
     }
 
