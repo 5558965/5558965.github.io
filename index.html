@@ -6720,6 +6720,16 @@
 
     <!-- ===== EFFETS DE CLIC ET INTERACTIONS ===== -->
     <style>
+        /* Masquer les icônes de partage du navigateur */
+        button[aria-label*="partage"],
+        button[aria-label*="share"],
+        a[href^="javascript:"],
+        .share-button,
+        [class*="share"],
+        [id*="share"] {
+            display: none !important;
+        }
+
         /* Effet ripple sur les boutons */
         .ripple {
             position: relative;
