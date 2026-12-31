@@ -6005,12 +6005,7 @@
       <i class="fas fa-moon"></i>
   </button>
 
-  <!-- Bouton Scroll to Top -->
-  <button id="scroll-to-top" class="scroll-to-top" aria-label="Retour en haut">
-      <i class="fas fa-arrow-up"></i>
-  </button>
-
-  <!-- Bouton WhatsApp Flottant -->
+<!-- Bouton WhatsApp Flottant -->
   <a href="https://wa.me/2250748208865?text=Bonjour%20Claver,%20je%20souhaite%20discuter%20de%20mon%20projet" target="_blank" class="whatsapp-float" aria-label="Contactez-nous sur WhatsApp">
       <i class="fab fa-whatsapp"></i>
   </a>
@@ -6052,39 +6047,6 @@
     }
 
     /* Bouton Scroll to Top */
-    .scroll-to-top {
-        position: fixed;
-        bottom: 80px;
-        right: 30px;
-        width: 55px;
-        height: 55px;
-        border-radius: 50%;
-        background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
-        color: white;
-        border: none;
-        cursor: pointer;
-        box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
-        z-index: 9998;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 1.2rem;
-        transition: all 0.3s ease;
-        opacity: 0;
-        visibility: hidden;
-        animation: fadeInUp 0.6s ease;
-    }
-
-    .scroll-to-top.show {
-        opacity: 1;
-        visibility: visible;
-    }
-
-    .scroll-to-top:hover {
-        transform: translateY(-5px) scale(1.1);
-        box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
-    }
-
     /* Bouton WhatsApp Flottant */
     .whatsapp-float {
         position: fixed;
@@ -6123,28 +6085,17 @@
 
     /* Responsive */
     @media (max-width: 768px) {
-        .scroll-to-top,
         .whatsapp-float {
             right: 20px;
             width: 50px;
             height: 50px;
+            bottom: 130px;
         }
         
         .theme-toggle {
             left: 20px;
             width: 50px;
             height: 50px;
-        }
-        
-        .scroll-to-top {
-            bottom: 70px;
-        }
-        
-        .whatsapp-float {
-            bottom: 130px;
-        }
-        
-        .theme-toggle {
             bottom: 20px;
         }
     }
@@ -6470,31 +6421,6 @@
     </script>
     <!-- ===== FIN DARK MODE ===== -->
 
-    <!-- ===== SCROLL TO TOP SCRIPT ===== -->
-    <script>
-    (function() {
-        const scrollToTopBtn = document.getElementById('scroll-to-top');
-        
-        // Afficher/masquer le bouton en fonction du scroll
-        window.addEventListener('scroll', function() {
-            if (window.pageYOffset > 300) {
-                scrollToTopBtn.classList.add('show');
-            } else {
-                scrollToTopBtn.classList.remove('show');
-            }
-        });
-        
-        // Scroll vers le haut au clic
-        scrollToTopBtn.addEventListener('click', function() {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-    })();
-    </script>
-    <!-- ===== FIN SCROLL TO TOP ===== -->
-
     <!-- ===== ANIMATIONS DE NOËL ===== -->
     <!-- Guirlandes lumineuses -->
     <div class="christmas-lights">
@@ -6802,12 +6728,12 @@
         }
 
         /* Effet de brillance sur hover */
-        .btn:hover, .whatsapp-float:hover, .scroll-to-top:hover, .theme-toggle:hover {
+        .btn:hover, .whatsapp-float:hover, .theme-toggle:hover {
             position: relative;
             overflow: hidden;
         }
 
-        .btn:hover::before, .whatsapp-float:hover::before, .scroll-to-top:hover::before, .theme-toggle:hover::before {
+        .btn:hover::before, .whatsapp-float:hover::before, .theme-toggle:hover::before {
             content: '';
             position: absolute;
             top: 0;
@@ -6948,7 +6874,7 @@
             }
 
             // Ajouter effet ripple aux boutons
-            const buttons = document.querySelectorAll('.btn, .whatsapp-float, .scroll-to-top, .theme-toggle');
+            const buttons = document.querySelectorAll('.btn, .whatsapp-float, .theme-toggle');
             buttons.forEach(button => {
                 button.addEventListener('click', function(e) {
                     // Créer plus de particules pour les boutons
@@ -6964,7 +6890,7 @@
             });
 
             // Effet de vibration sur les boutons flottants au survol
-            const floatingButtons = document.querySelectorAll('.whatsapp-float, .scroll-to-top, .theme-toggle');
+            const floatingButtons = document.querySelectorAll('.whatsapp-float, .theme-toggle');
             floatingButtons.forEach(button => {
                 button.addEventListener('mouseenter', function() {
                     this.style.animation = 'shake 0.5s';
