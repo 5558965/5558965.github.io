@@ -859,7 +859,7 @@
                     </h2>
                     <div class="lead mb-4 animate__animated animate__fadeIn animate__delay-1s text-white-50">
                         <p class="mb-3">React.js / Next.js • Laravel / Node.js • AWS Solutions Architect • Docker • CI/CD • observabilité</p>
-                        <p class="mb-0">Developer Fullstack avec 5 ans d'Expérience en conception et développement de site web et application. Spécialisé React.js / TypeScript côté front et Laravel / Node.js côté back.Je conçois et déploie des sites et applications fiables en production : conteneurisation Docker, pipelines CI/CD automatisés (GitLab/GitHub Actions), observabilité 3-piliers (logs, métriques, traces), alerting SRE et tests de charge.</p>
+                        <p class="mb-0">Developer Fullstack avec 6 ans d'Expérience en conception et développement de site web et application. Spécialisé React.js / TypeScript côté front et Laravel / Node.js côté back.Je conçois et déploie des sites et applications fiables en production : conteneurisation Docker, pipelines CI/CD automatisés (GitLab/GitHub Actions), observabilité 3-piliers (logs, métriques, traces), alerting SRE et tests de charge.</p>
                     </div>
                     <div class="d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap">
                         <a href="#contact" class="btn btn-danger btn-lg px-5 py-3 animate__animated animate__fadeInUp animate__delay-2s shadow-hover" style="background: linear-gradient(135deg, #d82c2e 0%, #ff4757 100%); border: none; font-weight: 600;">
@@ -878,7 +878,7 @@
                     <!-- Compteur de stats -->
                     <div class="hero-stats d-flex gap-3 flex-wrap justify-content-center justify-content-lg-start mt-4">
                         <div class="hero-stat-item text-center text-lg-start">
-                            <div class="hero-stat-number" data-target="5">0</div>
+                            <div class="hero-stat-number" data-target="6">0</div>
                             <div class="hero-stat-label">Ans d'expérience</div>
                         </div>
                         <div class="hero-stat-divider d-none d-lg-block"></div>
@@ -6047,10 +6047,45 @@
     }
 
     /* Bouton Scroll to Top */
+    #scrollToTopBtn {
+        position: fixed;
+        bottom: 90px;
+        right: 30px;
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        color: white;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        z-index: 9998;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+        opacity: 0;
+        transform: translateY(20px);
+        pointer-events: none;
+    }
+
+    #scrollToTopBtn.visible {
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+
+    #scrollToTopBtn:hover {
+        background: #128C7E;
+        box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+        transform: translateY(-4px);
+    }
+
     /* Bouton WhatsApp Flottant */
     .whatsapp-float {
         position: fixed;
-        bottom: 150px;
+        bottom: 30px;
         right: 30px;
         width: 55px;
         height: 55px;
@@ -6089,7 +6124,14 @@
             right: 20px;
             width: 50px;
             height: 50px;
-            bottom: 130px;
+            bottom: 20px;
+        }
+        
+        #scrollToTopBtn {
+            bottom: 80px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
         }
         
         .theme-toggle {
@@ -6915,4 +6957,4 @@
     </script>
     <!-- ===== FIN EFFETS DE CLIC ===== -->
 </body>
-</html>>
+</html>

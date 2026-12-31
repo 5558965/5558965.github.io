@@ -587,10 +587,10 @@
             <div class="ms-auto">
                 <div class="language-switcher d-flex gap-2">
                     <a href="index.html" class="lang-btn" data-lang="fr">
-                        <span class="flag">????</span> FR
+                        <span class="flag">🇫🇷</span> FR
                     </a>
                     <a href="index-en.html" class="lang-btn active" data-lang="en">
-                        <span class="flag">????</span> EN
+                        <span class="flag">🇬🇧</span> EN
                     </a>
                 </div>
             </div>
@@ -5988,12 +5988,6 @@
       <i class="fas fa-moon"></i>
   </button>
 
-  <a href="#contact" class="floating-cta" id="floatingCTA">
-      <span class="cta-pulse"></span>
-      <i class="fas fa-briefcase me-2"></i>
-      <span class="cta-text">Available for Hire</span>
-  </a>
-
   <!-- Bouton WhatsApp Flottant -->
   <a href="https://wa.me/2250748208865?text=Hello%20Claver,%20I%20would%20like%20to%20discuss%20my%20project" target="_blank" class="whatsapp-float" aria-label="Contact us on WhatsApp">
       <i class="fab fa-whatsapp"></i>
@@ -6035,17 +6029,46 @@
         transform: rotate(15deg);
     }
 
-    /* Bouton Scroll to Top */
-    
+    /* Scroll to Top Button */
+    #scrollToTopBtn {
+        position: fixed;
+        bottom: 90px;
+        right: 30px;
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        color: white;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        z-index: 9998;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+        opacity: 0;
+        transform: translateY(20px);
+        pointer-events: none;
+    }
 
-    
+    #scrollToTopBtn.visible {
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
 
-    
+    #scrollToTopBtn:hover {
+        background: #128C7E;
+        box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+        transform: translateY(-4px);
+    }
 
     /* Bouton WhatsApp Flottant */
     .whatsapp-float {
         position: fixed;
-        bottom: 150px;
+        bottom: 30px;
         right: 30px;
         width: 55px;
         height: 55px;
@@ -6081,6 +6104,14 @@
     /* Responsive */
     @media (max-width: 768px) {
         .whatsapp-float {
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            bottom: 20px;
+        }
+        
+        #scrollToTopBtn {
+            bottom: 80px;
             right: 20px;
             width: 50px;
             height: 50px;
@@ -6200,76 +6231,7 @@
         }
     }
 
-    /* CTA Flottant */
-    .floating-cta {
-        position: fixed;
-        bottom: 30px;
-        right: 30px;
-        background: linear-gradient(135deg, #d82c2e 0%, #ff4757 100%);
-        color: white;
-        padding: 15px 25px;
-        border-radius: 50px;
-        box-shadow: 0 10px 30px rgba(216, 44, 46, 0.4);
-        text-decoration: none;
-        font-weight: 600;
-        font-size: 0.95rem;
-        z-index: 9998;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        transition: all 0.3s ease;
-        animation: floatUpDown 3s ease-in-out infinite;
-    }
-
-    .floating-cta:hover {
-        transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 15px 40px rgba(216, 44, 46, 0.6);
-        color: white;
-    }
-
-    .floating-cta .cta-pulse {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 100%;
-        height: 100%;
-        border-radius: 50px;
-        background: rgba(216, 44, 46, 0.3);
-        animation: pulse 2s infinite;
-        pointer-events: none;
-    }
-
-    @keyframes pulse {
-        0% {
-            transform: translate(-50%, -50%) scale(1);
-            opacity: 1;
-        }
-        100% {
-            transform: translate(-50%, -50%) scale(1.5);
-            opacity: 0;
-        }
-    }
-
-    @keyframes floatUpDown {
-        0%, 100% {
-            transform: translateY(0);
-        }
-        50% {
-            transform: translateY(-10px);
-        }
-    }
-
-    @media (max-width: 768px) {
-        .floating-cta {
-            bottom: 20px;
-            right: 20px;
-            padding: 12px 20px;
-            font-size: 0.85rem;
-        }
-        .floating-cta .cta-text {
-            display: none;
-        }
+    
     }
   </style>
 
